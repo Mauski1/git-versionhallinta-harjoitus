@@ -1,7 +1,8 @@
-#include <iostream>
+#include "greetings.h"
 
 int main() {
-    std::cout << "Hello World!" << std::endl;
+    printGreetings();
 
     return 0;
 }
+
