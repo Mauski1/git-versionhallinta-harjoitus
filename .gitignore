@@ -1,0 +1,8 @@
+# Kaannetty ohjelma
+/hello
+
+# C++-objektitiedostot
+*.o
+
+# Valiaikaiset tiedostot
+*~
